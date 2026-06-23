@@ -1,0 +1,43 @@
+# Dependency directories
+node_modules/
+**/node_modules/
+
+# Build and test output
+test-results/
+playwright-report/
+blob-report/
+cypress/videos/
+cypress/screenshots/
+**/target/
+**/test-output/
+
+# Media/Screenshots
+screenshots/
+**/screenshots/
+*.png
+*.jpg
+*.jpeg
+*.gif
+
+# Python artifacts
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.venv/
+env/
+venv/
+
+# IDEs and editors
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# OS metadata
+.DS_Store
+Thumbs.db
